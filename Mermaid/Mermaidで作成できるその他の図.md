@@ -91,6 +91,7 @@ radar-beta
     axis Requirements, Design, Implementation, Testing, Documentation
     curve c1{3,4,5,2,3}
     curve c2{5,4,3,5,4}
+    graticule polygon
 ```
 
 ### ツリーマップ（treemap）
