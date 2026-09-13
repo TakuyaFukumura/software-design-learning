@@ -63,10 +63,10 @@ quadrantChart
 
 ```mermaid
 sankey-beta
-    入力,処理A,40
-    入力,処理B,60
-    処理A,出力,40
-    処理B,出力,60
+    Input,Process A,40
+    Input,Process B,60
+    Process A,Output,40
+    Process B,Output,60
 ```
 
 ### XYチャート（xychart-beta）
