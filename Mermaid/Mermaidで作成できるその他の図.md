@@ -88,9 +88,9 @@ xychart-beta
 
 ```mermaid
 radar-beta
-    axis A, B, C, D, E
-    curve c1{1,2,3,4,5}
-    curve c2{5,4,3,2,1}
+    axis 要件定義, 設計, 実装, テスト, ドキュメント
+    curve c1{3,4,5,2,3}
+    curve c2{5,4,3,5,4}
 ```
 
 ### ツリーマップ（treemap）
