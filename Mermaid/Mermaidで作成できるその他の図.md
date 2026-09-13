@@ -76,7 +76,7 @@ sankey-beta
 ```mermaid
 xychart-beta
     title "月別アクセス数"
-    x-axis [4月, 5月, 6月, 7月]
+    x-axis [April, May, June, July]
     y-axis "アクセス数" 0 --> 100
     bar [35, 50, 65, 80]
     line [35, 50, 65, 80]
