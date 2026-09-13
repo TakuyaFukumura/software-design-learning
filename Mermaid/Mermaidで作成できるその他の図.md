@@ -88,9 +88,9 @@ xychart-beta
 
 ```mermaid
 radar-beta
-    title Team Skills
-    axis Design, Implementation, Testing, Presentation
-    curve A[8, 7, 6, 9]
+    axis A, B, C, D, E
+    curve c1{1,2,3,4,5}
+    curve c2{5,4,3,2,1}
 ```
 
 ### ツリーマップ（treemap）
