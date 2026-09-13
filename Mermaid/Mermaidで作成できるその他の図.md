@@ -88,8 +88,8 @@ xychart-beta
 
 ```mermaid
 radar-beta
-    title チームのスキル
-    axis 設計, 実装, テスト, 説明
+    title Team Skills
+    axis Design, Implementation, Testing, Presentation
     curve A[8, 7, 6, 9]
 ```
 
